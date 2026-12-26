@@ -274,6 +274,36 @@ button.pill:hover{border-color:var(--accent);transform:translateY(-2px)}
 .tile--used{opacity:.25;pointer-events:none}
 .spell-tools{display:flex;gap:var(--space-3);justify-content:center;margin-top:var(--space-5)}
 
+/* 归类收纳 */
+.sort-card{text-align:center;padding:var(--space-3) 0 var(--space-4)}
+.basket-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3)}
+.basket{display:flex;align-items:center;gap:8px;min-height:64px;padding:10px 12px;border-radius:var(--radius-md);background:var(--surface-2);border:3px solid var(--border);font-weight:var(--weight-bold);text-align:left;box-shadow:var(--shadow-sm);transition:transform var(--dur-fast),border-color var(--dur-fast)}
+.basket:hover:not(:disabled){transform:translateY(-3px);border-color:var(--scene-accent)}
+.basket--ok{background:var(--success-subtle);border-color:var(--success);color:var(--success)}
+.basket__em{font-size:1.6rem;line-height:1}
+.basket__name{font-size:var(--text-sm)}
+
+/* 小老师模式 */
+.teach-task{text-align:center;margin-bottom:var(--space-4)}
+.pony-answer{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);border-radius:var(--radius-lg);background:linear-gradient(180deg,#fff,var(--scene-tint));border:2px solid var(--border-strong);margin-bottom:var(--space-5)}
+.pony-answer img{width:86px;flex:none;filter:drop-shadow(0 4px 6px rgba(100,60,120,.18))}
+.pony-answer__name{font-size:var(--text-xs);color:var(--scene-accent);font-weight:var(--weight-bold)}
+.pony-answer__text{font-family:var(--font-display);font-size:1.5rem;font-weight:var(--weight-bold);overflow-wrap:anywhere}
+.pony-answer__text--ok{color:var(--success)}
+.pony-answer__text--no{color:var(--danger);text-decoration:line-through}
+.teach-actions{display:flex;flex-wrap:wrap;gap:var(--space-3);justify-content:center}
+
+/* 中英连连看 */
+.match-board{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3)}
+.match-col{display:flex;flex-direction:column;gap:var(--space-2)}
+.match-card{min-height:56px;padding:8px 10px;border-radius:var(--radius-md);font-family:var(--font-display);font-weight:var(--weight-bold);font-size:1rem;text-align:center;overflow-wrap:anywhere;background:var(--surface);border:3px solid var(--border);box-shadow:var(--shadow-sm);transition:transform var(--dur-fast),border-color var(--dur-fast)}
+.match-card--en{color:var(--accent-2);border-color:var(--violet-100)}
+.match-card--zh{color:var(--accent);border-color:var(--pink-100)}
+.match-card:hover:not(:disabled){transform:translateY(-2px);border-color:var(--scene-accent)}
+.match-card--sel{background:var(--amber-100);border-color:var(--amber-500);color:var(--amber-600);transform:scale(1.03)}
+.match-card--no{background:var(--danger-subtle);border-color:var(--danger);color:var(--danger)}
+.match-card--gone{opacity:0;pointer-events:none;transform:scale(.7)}
+
 /* result */
 .result-card{text-align:center;padding:clamp(24px,4vw,44px);border-radius:var(--radius-xl);background:var(--surface);border:3px solid var(--border);box-shadow:var(--shadow-lg)}
 .result-card__stars{font-size:clamp(2.4rem,7vw,3.8rem);letter-spacing:.08em;margin-bottom:var(--space-2)}
@@ -294,6 +324,66 @@ button.pill:hover{border-color:var(--accent);transform:translateY(-2px)}
 .empty-state{text-align:center;padding:var(--space-12) var(--space-5);border-radius:var(--radius-lg);background:var(--surface);border:3px dashed var(--border-strong)}
 .empty-state__em{font-size:3.5rem;display:block;margin-bottom:var(--space-3)}
 
+/* 首页 · 今日复习小任务 */
+.today-grid{display:grid;grid-template-columns:1fr;gap:var(--space-4)}
+.today-task{display:flex;flex-direction:column;gap:8px;padding:var(--space-5);border-radius:var(--radius-lg);background:var(--surface);border:3px solid var(--border);box-shadow:var(--shadow-md)}
+.today-task__head{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:var(--weight-bold);font-size:1.08rem}
+.today-task__em{font-size:1.6rem;line-height:1}
+.today-task__desc{color:var(--text-muted);font-size:var(--text-sm);flex:1}
+.today-task .btn{margin-top:auto;align-self:flex-start}
+.streak-panel{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4);padding:var(--space-5);border-radius:var(--radius-lg);background:linear-gradient(180deg,#fff,var(--violet-100));border:2px solid #D8C6FF;margin-top:var(--space-4)}
+.streak-panel__txt{font-size:var(--text-sm);color:var(--text-muted);min-width:180px;flex:1}
+.streak-panel__txt b{display:block;font-family:var(--font-display);font-size:1.05rem;color:var(--text)}
+.mini-bars{display:flex;align-items:flex-end;gap:6px;height:62px}
+.mini-bar{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.68rem;color:var(--text-muted)}
+.mini-bar__col{width:16px;min-height:6px;border-radius:6px 6px 3px 3px;background:var(--accent-2);transition:height var(--dur-slow)}
+
+/* 小马谷成长阶梯 */
+.garden-strip{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3)}
+.garden-step{display:flex;flex-direction:column;align-items:center;gap:4px;padding:var(--space-4) 8px;border-radius:var(--radius-md);background:var(--surface);border:2px dashed var(--border-strong);text-align:center;filter:grayscale(1);opacity:.6}
+.garden-step--on{filter:none;opacity:1;border-style:solid;border-color:var(--scene-accent);background:linear-gradient(180deg,#fff,var(--scene-tint));box-shadow:var(--shadow-sm)}
+.garden-step__em{font-size:2rem;line-height:1}
+.garden-step__title{font-weight:var(--weight-bold);font-size:var(--text-sm)}
+.garden-step__hint{font-size:var(--text-xs);color:var(--text-muted)}
+
+/* 132 词图鉴墙 */
+.dex-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:thin}
+.dex-tab{flex:none;padding:8px 14px;border-radius:var(--radius-full);background:var(--surface);border:2px solid var(--border);font-weight:var(--weight-bold);font-size:var(--text-sm);white-space:nowrap}
+.dex-tab--on{background:var(--scene-accent);color:#fff;border-color:var(--scene-accent)}
+.dex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:var(--space-3)}
+.dex-card{display:flex;flex-direction:column;align-items:center;gap:2px;padding:var(--space-3) 8px;border-radius:var(--radius-md);background:var(--surface);border:2px solid var(--border);box-shadow:var(--shadow-sm);text-align:center;transition:transform var(--dur-fast),border-color var(--dur-fast)}
+.dex-card:hover{transform:translateY(-3px);border-color:var(--scene-accent)}
+.dex-card--seen{border-color:var(--scene-accent);background:var(--scene-tint)}
+.dex-card--done{border-color:var(--success);background:var(--success-subtle)}
+.dex-card__em{font-size:1.5rem;line-height:1.2}
+.dex-card__en{font-family:var(--font-display);font-weight:var(--weight-bold);font-size:.95rem;overflow-wrap:anywhere}
+.dex-card__zh{font-size:var(--text-xs);color:var(--text-muted);line-height:1.3}
+.dex-card__mark{font-size:.68rem;color:var(--text-faint)}
+.dex-card--done .dex-card__mark{color:var(--success);font-weight:var(--weight-bold)}
+.dex-modal{position:fixed;inset:0;z-index:var(--z-modal);display:grid;place-items:center;padding:16px;background:rgba(74,43,88,.48)}
+.dex-modal__card{width:min(100%,460px);max-height:90dvh;overflow:auto;padding:var(--space-6);border-radius:var(--radius-xl);background:var(--surface);border:3px solid #fff;box-shadow:var(--shadow-lg);text-align:center}
+.dex-modal__em{font-size:3rem;line-height:1.1}
+.dex-modal__en{font-family:var(--font-display);font-size:clamp(1.8rem,5vw,2.6rem);font-weight:var(--weight-bold);color:var(--scene-accent);overflow-wrap:anywhere}
+.dex-modal__zh{font-size:1.2rem;font-weight:var(--weight-bold);color:var(--accent-2);margin-bottom:var(--space-3)}
+.dex-modal__meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:var(--space-4)}
+.dex-modal__note{padding:10px 14px;border-radius:var(--radius-md);background:var(--surface-2);border:2px solid var(--border);font-size:var(--text-sm);text-align:left;margin-top:var(--space-3)}
+.dex-modal__note b{color:var(--scene-accent)}
+.dex-modal__close{margin-top:var(--space-5)}
+
+/* 辅导小抄 */
+.coach-grid{display:grid;grid-template-columns:1fr;gap:var(--space-4)}
+.coach-card{padding:var(--space-5);border-radius:var(--radius-lg);background:var(--surface);border:2px solid var(--border);box-shadow:var(--shadow-sm)}
+.coach-card h2{font-size:1.15rem;margin-bottom:var(--space-3)}
+.coach-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-3)}
+.coach-stat{padding:var(--space-3);border-radius:var(--radius-md);background:var(--surface-2);text-align:center}
+.coach-stat b{display:block;font-size:1.5rem;font-family:var(--font-display);color:var(--accent-2)}
+.coach-stat span{font-size:var(--text-xs);color:var(--text-muted)}
+.coach-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--border)}
+.coach-row:last-child{border-bottom:0}
+.coach-row__en{font-family:var(--font-display);font-weight:var(--weight-bold)}
+.coach-row__zh{color:var(--text-muted);font-size:var(--text-sm)}
+.coach-row__meta{margin-inline-start:auto;font-size:var(--text-xs);color:var(--text-faint)}
+
 .site-footer{margin-top:var(--section-y);padding:var(--space-8) 0 var(--space-10);text-align:center;color:var(--text-muted);font-size:var(--text-sm)}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);z-index:var(--z-toast);padding:10px 20px;border-radius:var(--radius-full);background:var(--text);color:#fff;font-weight:var(--weight-bold);opacity:0;pointer-events:none;transition:all var(--dur-base) var(--ease-out);max-width:90vw;text-align:center}
 .toast--show{opacity:1;transform:translateX(-50%) translateY(0)}
@@ -309,6 +399,9 @@ button.pill:hover{border-color:var(--accent);transform:translateY(-2px)}
   .mode-grid{grid-template-columns:1fr 1fr}
   .wrong-list{grid-template-columns:1fr 1fr}
   .cover-bars{grid-template-columns:1fr 1fr}
+  .today-grid{grid-template-columns:repeat(3,1fr)}
+  .coach-grid{grid-template-columns:1fr 1fr}
+  .basket__name{font-size:1rem}
 }
 @media(max-width:639px){
   :root{--text-hero:1.8rem}
@@ -329,6 +422,7 @@ button.pill:hover{border-color:var(--accent);transform:translateY(-2px)}
   .guide{flex-direction:column;align-items:flex-start}
   .guide__pony{width:100%}
   .scene-banner__inner{flex-wrap:nowrap}
+  .garden-strip{grid-template-columns:repeat(4,1fr)}
 }
 @media(min-width:1024px){
   .map-grid{grid-template-columns:repeat(3,1fr)}
@@ -358,7 +452,7 @@ button.pill:hover{border-color:var(--accent);transform:translateY(-2px)}
 <main id="app" class="container"></main>
 
 <footer class="site-footer">
-  <p>🌈 人教 PEP 2024 新版 · 三年级上册 Unit 1–6 全部 132 个单词 · 每一轮完整覆盖，不漏一个词</p>
+  <p>🌈 人教 PEP 2024 新版 · 三年级上册 Unit 1–6 全部 132 个单词 · 每轮全量覆盖，易错词按间隔重复回看</p>
   <p>学习进度保存在本机浏览器中，下次打开还能接着玩哦～</p>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -619,8 +713,48 @@ const MODES = [
   {key:'flash',icon:'🃏',title:'魔法闪卡',desc:'英文拼写 ↔ 中文意思，翻卡对照记牢',tag:'拼写↔中文',color:'#D63887',bg:'#FFE3F0'},
   {key:'choice',icon:'🔁',title:'双向对对碰',desc:'每个单词练两遍：看中文选拼写、看拼写选中文',tag:'每词 2 题',color:'#7C4DFF',bg:'#EFE6FF'},
   {key:'spell',icon:'🧩',title:'彩虹拼词',desc:'看中文和发音，把每个单词的字母完整拼出来',tag:'拼写过关',color:'#2F8FD0',bg:'#E1F3FF'},
-  {key:'sentence',icon:'💬',title:'句型小屋',desc:'课本核心句型对答练习，搭配单词一起记',tag:'句型加餐',color:'#157A4B',bg:'#E3F8EE'}
+  {key:'sentence',icon:'💬',title:'句型小屋',desc:'课本核心句型对答练习，搭配单词一起记',tag:'句型加餐',color:'#157A4B',bg:'#E3F8EE'},
+  {key:'sort',icon:'🧺',title:'归类收纳',desc:'把单词卡送回正确的主题篮子，边整理边记意思',tag:'全量 N 词',color:'#C96A14',bg:'#FFEAD6'},
+  {key:'match',icon:'🎀',title:'中英连连看',desc:'英文拼写和中文意思两两配对，一次消完一整关',tag:'配对消除',color:'#157A4B',bg:'#E3F8EE'},
+  {key:'twin',icon:'👯',title:'分清双胞胎',desc:'形近词、近义词摆在一起，专治默写看错写混',tag:'易混专项',color:'#9B4FD4',bg:'#F3E4FF'},
+  {key:'teach',icon:'👩‍🏫',title:'小老师模式',desc:'换你来考小马！它故意写错，你纠正它记得最牢',tag:'反向巩固',color:'#2F8FD0',bg:'#E1F3FF'}
 ];
+
+/* 六大主题篮子（对应 Unit 1–6，用于归类收纳） */
+const THEMES = [
+  {id:'u1',name:'打招呼与动作',em:'👋'},
+  {id:'u2',name:'我的家人',em:'🏡'},
+  {id:'u3',name:'动物朋友',em:'🐾'},
+  {id:'u4',name:'植物与水果',em:'🌱'},
+  {id:'u5',name:'颜色与自然',em:'🌈'},
+  {id:'u6',name:'数字与时刻',em:'🔢'}
+];
+
+/* 人工精选的三年级真易混词对（形近 / 义近 / 跨单元同形） */
+const TWIN_PAIRS = [
+  ['nice','nine'],['wave','have'],['grandma','grandpa'],['grandmother','grandfather'],
+  ['mother','father'],['brother','mother'],['small','tall'],['this','that'],['tree','three'],
+  ['give','five'],['make','cake'],['grass','grape'],['hello','help'],['good','look'],
+  ['meet','need'],['point','plant'],['smile','small'],['fish','five'],['grow','brown'],
+  ['grow','draw'],['grow','snow'],['colour','colourful'],['hand','have'],['water','father'],
+  ['listen','sister'],['pink','nine'],['shop','snow'],['garden','green'],['cute','cake'],
+  ['mum','mother'],['dad','father'],['grandma','grandmother'],['grandpa','grandfather'],
+  ['orange','orange'],['help','have'],['name','make'],['like','five']
+];
+
+/* 小马谷成长阶梯（轻量建设，按已掌握词数点亮） */
+const GARDEN_STAGES = [
+  {n:20,icon:'🌸',title:'花园开花',desc:'掌握 20 词，柔柔的花园醒来啦'},
+  {n:50,icon:'🌈',title:'彩虹桥亮灯',desc:'掌握 50 词，云宝点亮彩虹桥'},
+  {n:90,icon:'🏰',title:'城堡放烟花',desc:'掌握 90 词，紫悦城堡放烟花'},
+  {n:132,icon:'👑',title:'全册单词王',desc:'132 词全部掌握，小马谷为你欢呼'}
+];
+
+/* 日期与间隔重复：今天 → 隔天 → 隔 2 天 → 隔 4 天 → 隔 7 天 */
+const dayStr = d => d.toLocaleDateString('sv-SE');
+const todayStr = () => dayStr(new Date());
+function dayOffset(n){const d=new Date();d.setDate(d.getDate()+n);return dayStr(d)}
+const REVIEW_GAPS = [1,2,4,7];
 
 /* ============================================================
    4. 学习档案（覆盖记录 + 掌握记录 + 错题 + 断点）
@@ -629,8 +763,8 @@ const STORE_KEY = 'pony_english_full_v2';
 function loadStore(){
   try{
     const r=JSON.parse(localStorage.getItem(STORE_KEY)||'{}');
-    return {stars:r.stars||0, seen:r.seen||{}, learned:r.learned||{}, wrong:r.wrong||{}, badges:r.badges||[], sound:r.sound!==false, checkpoint:r.checkpoint||null};
-  }catch(e){return {stars:0,seen:{},learned:{},wrong:{},badges:[],sound:true,checkpoint:null}}
+    return {stars:r.stars||0, seen:r.seen||{}, learned:r.learned||{}, wrong:r.wrong||{}, badges:r.badges||[], sound:r.sound!==false, checkpoint:r.checkpoint||null, reviews:r.reviews||{}, history:r.history||{}};
+  }catch(e){return {stars:0,seen:{},learned:{},wrong:{},badges:[],sound:true,checkpoint:null,reviews:{},history:{}}}
 }
 let store=loadStore();
 function saveStore(){try{localStorage.setItem(STORE_KEY,JSON.stringify(store))}catch(e){}}
@@ -653,10 +787,54 @@ function markSeen(en,uid){
   }
   saveStore();updateStats();
 }
-function markLearned(en,uid){const k=wkey(uid||ctx.unitId,en);store.learned[k]=true;markSeen(en,uid);store.stars+=1;saveStore();updateStats()}
+function markLearned(en,uid){
+  const id=uid||ctx.unitId,k=wkey(id,en);
+  store.learned[k]=true;markSeen(en,uid);store.stars+=1;
+  scheduleReview(en,id,true);logPractice();
+  saveStore();updateStats();
+}
 function addWrong(w){if(!store.wrong[w.en])store.wrong[w.en]={...w,count:0};store.wrong[w.en].count++;saveStore();updateStats()}
 function removeWrong(en){delete store.wrong[en];saveStore();updateStats()}
 function addStars(n){store.stars+=n;saveStore();updateStats()}
+/* 间隔重复档案 */
+function reviewOf(uid,en){return store.reviews[wkey(uid,en)]||null}
+function scheduleReview(en,uid,ok){
+  const k=wkey(uid,en),r=store.reviews[k]||{level:0,misses:0};
+  if(ok){r.level=Math.min(REVIEW_GAPS.length,(r.level||0)+1);r.last=todayStr();r.due=dayOffset(REVIEW_GAPS[r.level-1]);r.misses=Math.max(0,(r.misses||0)-1)}
+  else{r.level=0;r.misses=(r.misses||0)+1;r.last=todayStr();r.due=todayStr()}
+  store.reviews[k]=r;saveStore();
+}
+function dueWords(){return ALL_WORDS.filter(w=>{const r=reviewOf(w.unitId,w.en);return r&&r.due&&r.due<=todayStr()})}
+function logPractice(){const d=todayStr();store.history[d]=(store.history[d]||0)+1;saveStore()}
+function last7Days(){const out=[];for(let i=6;i>=0;i--){const d=dayOffset(-i);out.push({label:d.slice(5).replace('-','/'),n:store.history[d]||0})}return out}
+/* 易混词查询 */
+function editDist(a,b){
+  let prev=Array.from({length:b.length+1},(_,i)=>i);
+  for(let i=1;i<=a.length;i++){
+    const cur=[i];
+    for(let j=1;j<=b.length;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));
+    prev=cur;
+  }
+  return prev[b.length];
+}
+function twinsOf(w){
+  const same=x=>x.unitId===w.unitId&&x.en===w.en,out=[],seen=new Set();
+  const push=x=>{if(!same(x)&&!seen.has(wkey(x.unitId,x.en))){seen.add(wkey(x.unitId,x.en));out.push(x)}};
+  TWIN_PAIRS.forEach(p=>{
+    if(p[0]===p[1]){if(w.en===p[0])ALL_WORDS.forEach(x=>{if(x.en===w.en)push(x)})}
+    else if(p.includes(w.en)){p.forEach(name=>ALL_WORDS.forEach(x=>{if(x.en===name)push(x)}))}
+  });
+  return out;
+}
+function closestWord(w){
+  let best=null,bd=99;
+  for(const x of ALL_WORDS){
+    if(x.en===w.en||x.zh===w.zh)continue;
+    const d=editDist(w.en,x.en);
+    if(d<bd){bd=d;best=x}
+  }
+  return best;
+}
 function unlockBadge(name){if(!store.badges.includes(name)){store.badges.push(name);saveStore();toast('🏅 获得新徽章：'+name)}}
 function updateStats(){
   document.getElementById('stat-stars').textContent=store.stars;
@@ -708,12 +886,101 @@ function makeSpell(w){
   return {type:'spell',word:w,unitId:w.unitId,letters:shuffle(w.en.split(''))};
 }
 function makeSentence(q){return {type:'sentence',item:q,unitId:q.u,answer:q.a,opts:shuffle(q.opts)}}
+/* 归类收纳：本单元全量词 + 其他主题词混排，全部送回正确主题篮子 */
+function makeSortQueue(uid){
+  const own=unitById(uid).words.map(w=>({...w,unitId:uid}));
+  const extra=shuffle(ALL_WORDS.filter(w=>w.unitId!==uid)).slice(0,Math.min(6,Math.ceil(own.length/4)));
+  return shuffle([...own,...extra]).map(w=>({type:'sort',word:w,unitId:w.unitId,roundUid:uid,answer:THEMES.find(t=>t.id===w.unitId).name}));
+}
+/* 分清双胞胎：本单元每词一题，干扰项优先取人工精选的形近/义近词 */
+function makeTwin(w){
+  const pool=twinsOf(w).filter(x=>x.en!==w.en);
+  const c=closestWord(w);if(c&&c.en!==w.en)pool.push(c);
+  while(pool.length<4){
+    const x=shuffle(ALL_WORDS).find(y=>y.en!==w.en&&y.zh!==w.zh&&!pool.some(d=>d.en===y.en));
+    if(!x)break;pool.push(x);
+  }
+  const uniqEn=[],uniqZh=[],seenEn=new Set([w.en]),seenZh=new Set([w.zh]);
+  for(const x of pool){if(!seenEn.has(x.en)){seenEn.add(x.en);uniqEn.push(x)}}
+  for(const x of pool){if(!seenZh.has(x.zh)){seenZh.add(x.zh);uniqZh.push(x)}}
+  const kind=Math.random()<.5?'zh2en':'en2zh';
+  if(kind==='zh2en'){
+    const pick=shuffle(uniqEn).slice(0,2);
+    return {type:'twin',word:w,unitId:w.unitId,kind,answer:w.en,
+      prompt:`${w.em} ${w.zh}`,hint:'这几个词长得很像，选出完全正确的拼写',
+      opts:shuffle([w,...pick]).map(x=>x.en),note:pick.map(x=>`${x.en} ＝ ${x.zh}`).join(' · ')};
+  }
+  const pick=shuffle(uniqZh).slice(0,2);
+  return {type:'twin',word:w,unitId:w.unitId,kind,answer:w.zh,
+    prompt:w.en,hint:'看清每一个字母，选出它真正的意思',
+    opts:shuffle([w,...pick]).map(x=>x.zh),note:pick.map(x=>`${x.en} ＝ ${x.zh}`).join(' · ')};
+}
+/* 小老师模式：孩子批改小马的答案，错了还要亲自纠正 */
+function typoOf(en){
+  if(en.length<=3)return en+'s';
+  const i=Math.max(1,Math.floor(en.length/2));
+  return en.slice(0,i)+en.slice(i+1);
+}
+function makeTeach(w,i){
+  const kind=i%2===0?'spell':'meaning';
+  const wrong=(i%3)!==2;
+  let ponyAnswer;
+  if(kind==='spell')ponyAnswer=wrong?typoOf(w.en):w.en;
+  else{const d=twinsOf(w).filter(x=>x.en!==w.en)[0]||closestWord(w);ponyAnswer=wrong?d.zh:w.zh}
+  return {type:'teach',word:w,unitId:w.unitId,kind,ponyAnswer,wrong};
+}
+/* 中英连连看：每板最多 6 对，走完整个单元全部词 */
+function makeMatchBoards(words){
+  const boards=[],ws=shuffle(words);
+  for(let i=0;i<ws.length;i+=6){
+    const chunk=ws.slice(i,i+6);
+    boards.push({
+      en:shuffle(chunk).map(w=>({key:wkey(w.unitId,w.en),text:w.en,word:w})),
+      zh:shuffle(chunk).map(w=>({key:wkey(w.unitId,w.en),text:w.zh,word:w})),
+      cleared:new Set(),wrong:new Set(),done:false
+    });
+  }
+  return boards;
+}
 
 /* ============================================================
    6. 视图与流程
    ============================================================ */
-let view='home',ctx={};
+let view='home',ctx={},dexUnit='u1',dexWord=null;
 function go(name,data){view=name;ctx=data||{};render();window.scrollTo({top:0,behavior:'instant'})}
+
+/* 最近 7 天小柱条 */
+function miniBarsHTML(){
+  const d=last7Days(),max=Math.max(4,...d.map(x=>x.n));
+  return `<div class="mini-bars">${d.map(x=>`<div class="mini-bar"><div class="mini-bar__col" style="height:${Math.max(6,Math.round(x.n/max*40))}px" title="${x.label} 掌握 ${x.n} 词"></div><span>${x.label}</span></div>`).join('')}</div>`;
+}
+/* 今日复习三张小马委托（入口，进去仍走整单元全量覆盖） */
+function todayTasksHTML(){
+  const wrong=Object.values(store.wrong),due=dueWords();
+  const rec=MODES.find(m=>m.key===['sort','match','twin','teach'][new Date().getDate()%4]);
+  const focus=wrong[0]?.unitId||due[0]?.unitId||'u1';
+  return `<div class="today-grid">
+    <div class="today-task"><div class="today-task__head"><span class="today-task__em">📕</span>回看易错词</div>
+      <p class="today-task__desc">${wrong.length?`有 <b>${wrong.length}</b> 个词还想再认一认，趁热打铁最有效`:'错题本是空的，继续保持！'}</p>
+      <button class="btn btn--sm btn--scene" data-action="${wrong.length?'wrong':'unit'}" ${wrong.length?'':'data-id="u1"'}>${wrong.length?'去错题本 →':'从 Unit 1 开始 →'}</button></div>
+    <div class="today-task"><div class="today-task__head"><span class="today-task__em">⏰</span>间隔复习提醒</div>
+      <p class="today-task__desc">${due.length?`<b>${due.length}</b> 个词到了该再见一面的日子，按计划回看记得牢`:'今天没有到期回看的词，可以往前走一关～'}</p>
+      <button class="btn btn--sm btn--violet" data-action="suggest-practice" data-id="${focus}">${due.length?'按建议练一轮 →':'挑一关复习 →'}</button></div>
+    <div class="today-task"><div class="today-task__head"><span class="today-task__em">${rec.icon}</span>今天换个玩法</div>
+      <p class="today-task__desc">试试「${rec.title}」：${rec.desc}</p>
+      <button class="btn btn--sm" data-action="mode" data-mode="${rec.key}" data-id="${focus}">玩一局 →</button></div>
+  </div>
+  <div class="streak-panel"><div class="streak-panel__txt"><b>最近 7 天掌握记录</b>已累计收集 ${store.stars} 颗友谊之星 · 每轮依然覆盖整单元全部单词</div>${miniBarsHTML()}</div>`;
+}
+/* 按间隔重复建议加权：本单元全量双向题 + 到期词再练一遍 */
+function suggestPractice(uid){
+  const words=unitById(uid).words.map(w=>({...w,unitId:uid}));
+  const due=new Set(dueWords().map(w=>wkey(w.unitId,w.en)));
+  const items=shuffle(words.flatMap(makeChoicePair));
+  items.push(...shuffle(words.filter(w=>due.has(wkey(w.unitId,w.en)))).flatMap(makeChoicePair));
+  ctx={mode:'choice',unitId:uid,items,idx:0,score:0,answered:false,lastOk:null,chosen:null,spellFilled:[],teachFix:false,flashFlip:false,startedAt:Date.now()};
+  go('play',ctx);
+}
 
 /* 首页 */
 function renderHome(){
@@ -757,7 +1024,7 @@ function renderHome(){
       <div class="hero__copy">
         <span class="hero__tag">✨ 人教 PEP 2024 新版 · 三年级上册 · 132 词全量复习</span>
         <h1>欢迎来到<br><span class="rainbow-word">友谊魔法英语乐园</span></h1>
-        <p class="hero__desc">和六位小马伙伴一起，把 Unit 1–6 的 <strong>每一个单词</strong>都记牢：<strong>看拼写懂中文、看中文会拼写</strong>，还要跟着发音读准。每一轮都走过全部单词，一个也不漏！</p>
+        <p class="hero__desc">和六位小马伙伴一起，把 Unit 1–6 的 <strong>每一个单词</strong>都记牢：<strong>看拼写懂中文、看中文会拼写</strong>。闪卡、归类、连连看、分清双胞胎、当小老师轮着玩，易错词还会按遗忘节奏回来找你～</p>
         <div class="hero__actions">
           <button class="btn btn--lg" data-action="full">🏰 全册 132 词大通关</button>
           <button class="btn btn--violet btn--lg" data-action="unit" data-id="u1">🗺️ 从 Unit 1 开始</button>
@@ -767,10 +1034,20 @@ function renderHome(){
       <div class="hero__ponies">${ponies}</div>
     </section>
 
+    <section class="section" aria-labelledby="today-title">
+      <div class="section__head">
+        <div><h2 class="section__title" id="today-title">☀️ 今天的复习小任务</h2><p class="section__sub">一对一陪练建议：先看易错与到期词，再任选一种玩法完整走一遍本单元</p></div>
+      </div>
+      ${todayTasksHTML()}
+    </section>
+
     <section class="section" aria-labelledby="cover-title">
       <div class="section__head">
         <div><h2 class="section__title" id="cover-title">📚 全册单词复习地图</h2><p class="section__sub">点开任意一座地标，玩一轮就能把那一关的每个词都「拼写 ↔ 中文」双向过一遍</p></div>
-        <button class="btn btn--ghost btn--sm" data-action="wrong">📕 错题本 (${Object.keys(store.wrong).length})</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn btn--ghost btn--sm" data-action="wrong">📕 错题本 (${Object.keys(store.wrong).length})</button>
+          <button class="btn btn--ghost btn--sm" data-action="coach">👩‍🏫 辅导小抄</button>
+        </div>
       </div>
       <div class="cover-panel">
         <div class="cover-panel__top">
@@ -781,6 +1058,15 @@ function renderHome(){
       </div>
     </section>
 
+    <section class="section" aria-labelledby="garden-title">
+      <div class="section__head">
+        <div><h2 class="section__title" id="garden-title">🌈 小马谷成长阶梯</h2><p class="section__sub">每掌握一个词，小马谷就亮起来一点点</p></div>
+      </div>
+      <div class="garden-strip">${GARDEN_STAGES.map(s=>`<div class="garden-step ${masteredCount()>=s.n?'garden-step--on':''}">
+        <span class="garden-step__em">${s.icon}</span><span class="garden-step__title">${s.title}</span>
+        <span class="garden-step__hint">掌握 ${s.n} 词${masteredCount()>=s.n?' · 已点亮':' · 待解锁'}</span></div>`).join('')}</div>
+    </section>
+
     <section class="section" aria-labelledby="map-title">
       <div class="section__head">
         <div><h2 class="section__title" id="map-title">🗺️ 六大魔法地标</h2><p class="section__sub">每座地标场景都各不相同，点小马或按钮进入～</p></div>
@@ -788,12 +1074,97 @@ function renderHome(){
       <div class="map-wrap"><div class="map-grid">${cards}</div></div>
     </section>
 
+    ${dexSectionHTML()}
+
     <section class="section" aria-labelledby="badge-title">
       <div class="section__head">
         <div><h2 class="section__title" id="badge-title">🏅 我的友谊徽章墙</h2><p class="section__sub">完成对应单元的玩法即可点亮徽章</p></div>
       </div>
       <div class="badge-grid">${badges}</div>
     </section>`;
+}
+
+/* 132 词图鉴墙 */
+function dexSectionHTML(){
+  const tabs=UNITS.map(u=>`<button class="dex-tab ${dexUnit===u.id?'dex-tab--on':''}" data-action="dex-tab" data-id="${u.id}">${u.no.replace('Unit ','U')} · ${u.cn}</button>`).join('');
+  const u=unitById(dexUnit);
+  const cards=u.words.map(w=>{
+    const done=isLearned(u.id,w.en),seen=isSeen(u.id,w.en);
+    return `<button class="dex-card ${done?'dex-card--done':seen?'dex-card--seen':''}" data-action="dex-word" data-id="${u.id}" data-en="${esc(w.en)}" aria-label="查看 ${esc(w.en)} 的小百科">
+      <span class="dex-card__em">${w.em}</span><span class="dex-card__en">${esc(w.en)}</span>
+      <span class="dex-card__zh">${esc(w.zh)}</span>
+      <span class="dex-card__mark">${done?'★ 已掌握':seen?'✓ 已复习':'未收集'}</span></button>`;
+  }).join('');
+  return `<section class="section" aria-labelledby="dex-title">
+    <div class="section__head">
+      <div><h2 class="section__title" id="dex-title">📖 132 词单词图鉴</h2>
+        <p class="section__sub">点开任意一张卡，看拼写、中文、发音、课本例句和容易弄混的词</p></div>
+      <span class="pill pill--cover">已收集 ${masteredCount()}/${TOTAL_WORDS}</span></div>
+    <div class="dex-tabs" data-scene="${u.id}">${tabs}</div>
+    <div class="dex-grid" data-scene="${u.id}">${cards}</div></section>`;
+}
+function dexModalHTML(){
+  if(!dexWord)return '';
+  const w=dexWord,u=unitById(w.unitId),theme=THEMES.find(t=>t.id===w.unitId);
+  const twins=twinsOf(w).filter(x=>x.en!==w.en&&x.zh!==w.zh).slice(0,3);
+  const same=ALL_WORDS.filter(x=>x.en===w.en&&x.unitId!==w.unitId);
+  const sample=SENTENCE_QUIZ.find(q=>(q.a||'').toLowerCase().includes(w.en.toLowerCase())||(q.q||'').toLowerCase().includes(w.en.toLowerCase()));
+  const friends=shuffle(u.words.filter(x=>x.en!==w.en)).slice(0,4);
+  const notes=[];
+  if(twins.length)notes.push(`👯 容易弄混：<b>${twins.map(x=>x.en+' ＝ '+x.zh).join(' · ')}</b>`);
+  if(same.length)notes.push(`🔁 跨单元同形：${same.map(x=>`${unitById(x.unitId).no} 里是「${esc(x.zh)}」`).join(' · ')}`);
+  if(sample)notes.push(`💬 课本例句：<b>${esc(sample.a)}</b>（${esc(sample.qZh)}）`);
+  else notes.push(`💬 同类伙伴：${friends.map(f=>`<b>${esc(f.en)}</b> ${esc(f.zh)}`).join(' · ')}`);
+  notes.push(`🏷️ 主题篮子：${theme.em} ${theme.name} · ${u.place}`);
+  return `<div class="dex-modal" role="dialog" aria-modal="true" aria-label="${esc(w.en)} 单词小百科">
+    <div class="dex-modal__card" data-scene="${u.id}">
+      <span class="dex-modal__em">${w.em}</span>
+      <div class="dex-modal__en">${esc(w.en)}</div>
+      <div class="dex-modal__zh">${esc(w.zh)}</div>
+      <div class="dex-modal__meta"><span class="pill pill--cover">${u.no}</span>
+        <span class="pill pill--star">${isLearned(u.id,w.en)?'★ 已掌握':isSeen(u.id,w.en)?'✓ 已复习':'○ 未收集'}</span>
+        ${(()=>{const r=reviewOf(u.id,w.en);return r?`<span class="pill">⏰ 下次回看 ${r.due.slice(5)}</span>`:''})()}</div>
+      <button class="big-speak" data-action="say" data-text="${esc(w.en)}">🔊 听一听发音</button>
+      ${notes.map(n=>`<div class="dex-modal__note">${n}</div>`).join('')}
+      <div class="dex-modal__note">✨ 同一地标的小伙伴：${friends.map(f=>`<button class="word-chip" style="display:inline-flex;min-width:0;padding:4px 10px;margin:3px 2px" data-action="dex-word" data-id="${u.id}" data-en="${esc(f.en)}">${esc(f.en)} ${esc(f.zh)}</button>`).join('')}</div>
+      <button class="btn btn--scene dex-modal__close" data-action="dex-close">关闭小百科</button>
+    </div></div>`;
+}
+
+/* 辅导小抄：给一对一陪练的老师看 */
+function renderCoach(){
+  const wrong=Object.values(store.wrong).sort((a,b)=>b.count-a.count),due=dueWords();
+  const tally={};[...wrong,...due].forEach(w=>{tally[w.unitId]=(tally[w.unitId]||0)+1});
+  const focus=Object.keys(tally).sort((a,b)=>tally[b]-tally[a])[0]||'u1';
+  const rows=(list,empty)=>list.length?list.slice(0,14).map(w=>{const u=unitById(w.unitId),r=reviewOf(w.unitId,w.en);
+      return `<div class="coach-row"><span>${w.em}</span><span class="coach-row__en">${esc(w.en)}</span>
+        <span class="coach-row__zh">${esc(w.zh)}</span>
+        <span class="coach-row__meta">${u.no} · 错 ${(store.wrong[w.en]||{}).count||0} 次${r?' · 上次 '+r.last.slice(5):''}</span>
+        <button class="btn btn--ghost btn--sm" data-action="say" data-text="${esc(w.en)}">🔊</button></div>`}).join(''):`<p style="color:var(--text-muted);font-size:var(--text-sm)">${empty}</p>`;
+  const twinTips=wrong.filter(w=>twinsOf(w).some(x=>x.en!==w.en)).slice(0,6)
+    .map(w=>`<div class="coach-row"><span class="coach-row__en">${esc(w.en)}</span><span class="coach-row__zh">${esc(w.zh)}</span>
+      <span class="coach-row__meta">易混：${esc(twinsOf(w).filter(x=>x.en!==w.en).slice(0,2).map(x=>x.en).join(' / '))}</span></div>`).join('');
+  return `<button class="btn btn--ghost btn--sm" data-action="home" style="margin-bottom:var(--space-4)">← 返回小马谷首页</button>
+    <section class="scene-banner" data-scene="u4">${sceneSVG('u4')}
+      <div class="scene-banner__inner"><img class="scene-banner__pony" src="${ART.twilight}" alt="紫悦" width="190" height="171">
+        <div class="scene-banner__copy"><span class="scene-banner__eyebrow">👩‍🏫 一对一陪练视图</span>
+          <h1>辅导小抄</h1><p class="scene-banner__cn">一眼看清今天该补哪几个词；点进任一玩法仍会完整走一遍本单元全部单词。</p></div></div></section>
+    <section class="section"><div class="coach-grid">
+      <div class="coach-card"><h2>今日概况</h2><div class="coach-stats">
+        <div class="coach-stat"><b>${coveredCount()}</b><span>已复习 / ${TOTAL_WORDS}</span></div>
+        <div class="coach-stat"><b>${masteredCount()}</b><span>已掌握 / ${TOTAL_WORDS}</span></div>
+        <div class="coach-stat"><b>${wrong.length}</b><span>错词待巩固</span></div>
+        <div class="coach-stat"><b>${due.length}</b><span>到期该回看</span></div></div>
+        <div style="margin-top:var(--space-4);padding:10px 14px;border-radius:var(--radius-md);background:var(--surface-2)">
+          <b>建议本轮从 ${unitById(focus).no} 开始</b><br><span style="font-size:var(--text-sm);color:var(--text-muted)">优先照顾错词与到期词，同时覆盖该单元全部 ${unitById(focus).words.length} 个词。</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--space-4)">
+          <button class="btn btn--sm btn--scene" data-action="suggest-practice" data-id="${focus}">🎯 按建议练一轮</button>
+          <button class="btn btn--sm btn--violet" data-action="teach" data-id="${focus}">👩‍🏫 让孩子当小老师</button></div>
+        <div style="margin-top:var(--space-5)"><b style="font-size:var(--text-sm)">最近 7 天掌握记录</b>${miniBarsHTML()}</div></div>
+      <div class="coach-card"><h2>错词排行（按出错次数）</h2>${rows(wrong,'暂时没有错词，真棒！')}</div>
+      <div class="coach-card"><h2>到期回看（间隔重复）</h2>${rows(due,'今天没有到期回看的词。')}</div>
+      <div class="coach-card"><h2>易混词提醒</h2>${twinTips||'<p style="color:var(--text-muted);font-size:var(--text-sm)">还没有记录到易混错词。</p>'}</div>
+    </div></section>`;
 }
 
 /* 单元场景页 */
@@ -811,7 +1182,9 @@ function renderUnit(){
         <span class="mode-card__tag">${mo.tag} · ${mo.key==='sentence'?'本关句型':'全部 '+u.words.length+' 词'}</span></span>
       <span class="mode-card__go">→</span></button>`).join('');
   return `<div data-scene="${u.id}">
-    <button class="btn btn--ghost btn--sm" data-action="home" style="margin-bottom:var(--space-4)">← 返回小马谷地图</button>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:var(--space-4)">
+      <button class="btn btn--ghost btn--sm" data-action="home">← 返回小马谷地图</button>
+      <button class="btn btn--ghost btn--sm" data-action="coach">👩‍🏫 辅导小抄</button></div>
     <section class="scene-banner">
       ${sceneSVG(u.scene)}
       <div class="scene-banner__inner">
@@ -854,13 +1227,21 @@ function startPlay(mode,uid){
   else if(mode==='choice') items=shuffle(words.flatMap(makeChoicePair));                  // 全量 N 词 × 双向 2 题
   else if(mode==='spell') items=shuffle(words).map(makeSpell);                            // 全量 N 词拼词
   else if(mode==='sentence') items=shuffle(SENTENCE_QUIZ.filter(q=>q.u===uid)).map(makeSentence);
+  else if(mode==='sort') items=makeSortQueue(uid);
+  else if(mode==='twin') items=shuffle(words).map(makeTwin);
+  else if(mode==='teach') items=shuffle(words).map((w,i)=>makeTeach(w,i));
+  else if(mode==='match'){
+    items=words.map(w=>({type:'match',word:w,unitId:uid}));
+    ctx={mode,unitId:uid,items,boards:makeMatchBoards(words),boardIdx:0,matchSel:null,matchMsg:'',idx:0,score:0,answered:false,lastOk:null,chosen:null,spellFilled:[],flashFlip:false,startedAt:Date.now()};
+    go('play',ctx);return;
+  }
   else if(mode==='wrong') items=shuffle(Object.values(store.wrong).flatMap(makeChoicePair));
   else if(mode==='full'){
     const startIdx=UNITS.findIndex(x=>x.id===uid);
     items=makeFullQueue(startIdx);
   }
   if(!items.length){toast('这一关暂时没有题目哦～');return}
-  ctx={mode,unitId:uid,items,idx:0,score:0,answered:false,lastOk:null,chosen:null,spellFilled:[],flashFlip:false,startedAt:Date.now()};
+  ctx={mode,unitId:uid,items,idx:0,score:0,answered:false,lastOk:null,chosen:null,spellFilled:[],teachFix:false,flashFlip:false,startedAt:Date.now()};
   go('play',ctx);
 }
 function makeFullQueue(startUnitIdx){
@@ -887,8 +1268,12 @@ function saveCheckpoint(){
 
 function guideText(){
   const u=unitById(ctx.unitId);
-  if(ctx.answered)return ctx.lastOk?PRAISE[Math.floor(Math.random()*PRAISE.length)]:CHEER[Math.floor(Math.random()*CHEER.length)];
+  if(ctx.answered&&ctx.mode!=='match')return ctx.lastOk?PRAISE[Math.floor(Math.random()*PRAISE.length)]:CHEER[Math.floor(Math.random()*CHEER.length)];
   if(ctx.mode==='flash')return '点卡片翻面看意思，会了就点「我认识啦」！';
+  if(ctx.mode==='sort')return '看清拼写和意思，把这张卡送回它的主题篮子吧～';
+  if(ctx.mode==='twin')return '这两个词长得像，仔细看字母，别被长得像的词骗到哦！';
+  if(ctx.mode==='teach')return ctx.teachFix?'来当小老师，把正确的答案补上吧！':`今天换你当老师，看看${u.ponyName}答得对不对～`;
+  if(ctx.mode==='match')return '点一个英文，再点它的中文，配成一对就消失啦！';
   if(ctx.mode==='choice'||ctx.mode==='full'||ctx.mode==='wrong')return '认真看、仔细听，选出正确答案吧～';
   if(ctx.mode==='spell')return '按顺序点字母砖，把单词拼完整！';
   return '想想课本里的句子，选出最合适的一句！';
@@ -898,14 +1283,15 @@ function correctAnswer(){
   ctx.lastOk=true;ctx.answered=true;ctx.score++;addStars(1);
   const item=ctx.items[ctx.idx];
   if(item.word){markLearned(item.word.en,item.unitId);removeWrong(item.word.en);speak(item.word.en)}
+  if(ctx.mode==='teach'&&ctx.teachFix){addStars(1);toast('👩‍🏫 小老师纠正得真棒，额外奖励一颗星！')}
   if(ctx.mode==='sentence')speak(item.answer);
-  if(item.word&&ctx.mode!=='sentence')unlockBadge(unitById(item.unitId).badgeName);
+  if(item.word&&ctx.mode!=='sentence')unlockBadge(unitById(ctx.unitId).badgeName);
   confetti();render();
 }
 function wrongAnswer(){
   ctx.lastOk=false;ctx.answered=true;
   const item=ctx.items[ctx.idx];
-  if(item.word){markSeen(item.word.en,item.unitId);addWrong(item.word)}
+  if(item.word){markSeen(item.word.en,item.unitId);addWrong(item.word);scheduleReview(item.word.en,item.unitId,false)}
   render();
 }
 function nextItem(){
@@ -918,7 +1304,7 @@ function nextItem(){
     }
     ctx.finished=true;go('result',{...ctx});return;
   }
-  ctx.idx++;ctx.answered=false;ctx.lastOk=null;ctx.chosen=null;ctx.spellFilled=[];ctx.flashFlip=false;
+  ctx.idx++;ctx.answered=false;ctx.lastOk=null;ctx.chosen=null;ctx.spellFilled=[];ctx.teachFix=false;ctx.fixLetters=null;ctx.flashFlip=false;
   if(ctx.mode==='full'&&ctx.items[ctx.idx].unitId!==ctx.unitId){ctx.unitId=ctx.items[ctx.idx].unitId;saveCheckpoint()}
   render();
 }
@@ -926,14 +1312,19 @@ function nextItem(){
 /* 玩法渲染 */
 function renderPlay(){
   const u=unitById(ctx.unitId),item=ctx.items[ctx.idx],total=ctx.items.length;
-  const pct=Math.round((ctx.idx+(ctx.answered?1:0))/total*100);
-  const title={flash:'🃏 魔法闪卡',choice:'🔁 双向对对碰',spell:'🧩 彩虹拼词',sentence:'💬 句型小屋',full:'🏰 全册 132 词双向大通关',wrong:'📕 错题再练一次'}[ctx.mode]||'复习';
+  const title={flash:'🃏 魔法闪卡',choice:'🔁 双向对对碰',spell:'🧩 彩虹拼词',sentence:'💬 句型小屋',
+    sort:'🧺 归类收纳',match:'🎀 中英连连看',twin:'👯 分清双胞胎',teach:'👩‍🏫 小老师模式',
+    full:'🏰 全册 132 词双向大通关',wrong:'📕 错题再练一次'}[ctx.mode]||'复习';
   const guide=`<aside class="guide">
       <img class="guide__pony" src="${ART[u.pony]}" alt="${u.ponyName}" width="200" height="180">
       <div class="guide__speech"><div class="guide__name">${u.ponyName} · ${u.place}</div>
         <div class="speech">${esc(guideText())}</div></div></aside>`;
+  if(ctx.mode==='match')return matchView(u,title,guide,total);
   let body='';
   if(ctx.mode==='flash')body=flashHTML(item.word);
+  else if(ctx.mode==='sort')body=sortHTML(item);
+  else if(ctx.mode==='twin')body=twinHTML(item);
+  else if(ctx.mode==='teach')body=ctx.teachFix?teachFixHTML(item):teachHTML(item,u);
   else if(item.type==='spell')body=spellHTML(item);
   else if(item.type==='spell-pick')body=spellPickHTML(item);
   else if(item.type==='sentence')body=sentenceHTML(item);
@@ -942,7 +1333,7 @@ function renderPlay(){
     <div class="play-top">
       <button class="btn btn--ghost btn--sm" data-action="${ctx.mode==='full'?'home':'unit'}" data-id="${u.id}">← ${ctx.mode==='full'?'保存进度':'退出'}</button>
       <span class="play-top__label">${title} · ${u.no} · 第 ${ctx.idx+1}/${total} 题</span>
-      <div class="play-top__bar"><div class="play-top__fill" style="width:${pct}%"></div></div>
+      <div class="play-top__bar"><div class="play-top__fill" style="width:${Math.round((ctx.idx+(ctx.answered?1:0))/total*100)}%"></div></div>
       <span class="pill pill--star">⭐ ${ctx.score}</span>
     </div>
     <div class="play-stage">${guide}<div class="quiz-card">${body}</div></div>
@@ -1026,6 +1417,112 @@ function sentenceHTML(item){
     <div class="choice-grid">${item.opts.map(o=>choiceBtn(o,item.answer)).join('')}</div>${feedbackHTML(item.answer)}`;
 }
 
+/* 归类收纳 · 主题篮子 */
+function sortHTML(item){
+  const w=item.word;
+  const baskets=THEMES.map(t=>`<button class="basket ${ctx.answered&&t.name===item.answer?'basket--ok':''}" data-action="basket" data-theme="${t.id}" ${ctx.answered?'disabled':''}>
+      <span class="basket__em">${t.em}</span><span class="basket__name">${esc(t.name)}</span></button>`).join('');
+  return `<span class="quiz-card__tag">${unitNoFor(w)} · 归类收纳 · 第 ${ctx.idx+1}/${ctx.items.length} 张</span>
+    <div class="sort-card"><span class="quiz-card__em">${w.em}</span>
+      <div class="quiz-card__prompt">${esc(w.en)}</div>
+      <p class="quiz-card__hint">${esc(w.zh)} · 这张单词卡该住进哪个主题篮子？</p>
+      <button class="big-speak" data-action="say" data-text="${esc(w.en)}">🔊 听发音</button></div>
+    <div class="basket-grid">${baskets}</div>
+    ${feedbackHTML(item.answer)}
+    ${ctx.answered&&!ctx.lastOk?`<div class="pair-tip">🧺 正确篮子：<strong>${esc(item.answer)}</strong></div>`:''}`;
+}
+
+/* 分清双胞胎 · 易混词专项 */
+function twinHTML(item){
+  const w=item.word;
+  return `<span class="quiz-card__tag">${unitNoFor(w)} · 分清双胞胎 · ${item.kind==='zh2en'?'看中文选拼写':'看拼写选意思'}</span>
+    <div class="quiz-card__prompt">${esc(item.prompt)}</div>
+    <p class="quiz-card__hint">${esc(item.hint)}</p>
+    ${item.kind==='en2zh'?`<button class="big-speak" data-action="say" data-text="${esc(w.en)}">🔊 听发音</button>`:''}
+    <div class="choice-grid">${item.opts.map(o=>choiceBtn(o,item.answer)).join('')}</div>
+    ${feedbackHTML(item.answer)}
+    ${ctx.answered?`<div class="pair-tip">👯 容易弄混的词：${esc(item.note)}</div>`:''}`;
+}
+
+/* 小老师模式 · 反向巩固 */
+function teachHTML(item,u){
+  const w=item.word,isSpell=item.kind==='spell';
+  return `<span class="quiz-card__tag">${unitNoFor(w)} · 小老师模式 · 第 ${ctx.idx+1}/${ctx.items.length} 题</span>
+    <div class="teach-task"><p class="quiz-card__hint">${isSpell?`请${u.ponyName}根据中文拼出英文：`:`请${u.ponyName}说出这个词的中文意思：`}</p>
+      ${isSpell?`<span class="quiz-card__em">${w.em}</span>`:''}
+      <div class="quiz-card__prompt">${esc(isSpell?w.zh:w.en)}</div>
+      <button class="big-speak" data-action="say" data-text="${esc(w.en)}">🔊 听标准发音</button></div>
+    <div class="pony-answer"><img src="${ART[u.pony]}" alt="${u.ponyName}" width="86" height="78">
+      <div><div class="pony-answer__name">${u.ponyName}的答案</div>
+        <div class="pony-answer__text ${ctx.answered?(item.wrong?'pony-answer__text--no':'pony-answer__text--ok'):''}">${esc(item.ponyAnswer)}</div></div></div>
+    ${ctx.answered?`<div class="feedback ${ctx.lastOk?'':'feedback--no'}" role="status">
+      <span>${ctx.lastOk?'🎉 你判得真准，不愧是小老师！':'💡 再看看：'+esc(w.en)+' ＝ '+esc(w.zh)}</span>
+      <button class="btn btn--sm ${ctx.lastOk?'btn--scene':'btn--ghost'}" data-action="next">下一题 →</button></div>
+      <div class="pair-tip">📌 拼写 ↔ 中文：<strong>${esc(w.en)}</strong> ＝ ${esc(w.zh)}</div>`:
+      `<div class="teach-actions">
+        <button class="btn btn--scene" data-action="teach-judge" data-ok="1">✅ 答对啦</button>
+        <button class="btn btn--ghost" data-action="teach-judge" data-ok="0">✏️ 不对，我来纠正</button>
+      </div>`}`;
+}
+function teachFixHTML(item){
+  const w=item.word;
+  if(item.kind==='meaning'){
+    const seen=new Set([w.zh]),ds=[];
+    const add=x=>{if(x&&x.en!==w.en&&!seen.has(x.zh)){seen.add(x.zh);ds.push(x)}};
+    twinsOf(w).forEach(add);add(closestWord(w));
+    for(let k=0;k<30&&ds.length<3;k++)add(shuffle(ALL_WORDS)[0]);
+    const opts=shuffle([w,...ds.slice(0,3)]).map(x=>x.zh);
+    return `<span class="quiz-card__tag">${unitNoFor(w)} · 小老师纠正时间</span>
+      <div class="quiz-card__prompt">${esc(w.en)}</div>
+      <p class="quiz-card__hint">小马答错了，请选出正确的中文意思～</p>
+      <button class="big-speak" data-action="say" data-text="${esc(w.en)}">🔊 听发音</button>
+      <div class="choice-grid">${opts.map(o=>`<button class="choice ${ctx.answered?(o===w.zh?'choice--ok':(o===ctx.chosen?'choice--no':'choice--dim')):''}" data-action="teach-fix-choose" data-val="${esc(o)}" ${ctx.answered?'disabled':''}>${esc(o)}</button>`).join('')}</div>
+      ${feedbackHTML(w.zh)}`;
+  }
+  const filled=ctx.spellFilled;
+  const slots=w.en.split('').map((ch,i)=>`<button class="slot ${filled[i]!=null?'slot--filled':(i===filled.length?'slot--next':'')}" data-action="slot" data-i="${i}" aria-label="第${i+1}个字母">${filled[i]!=null?esc(filled[i].ch):''}</button>`).join('');
+  const letters=ctx.fixLetters||w.en.split('');
+  const tiles=letters.map((ch,i)=>`<button class="tile ${filled.some(f=>f.i===i)?'tile--used':''}" data-action="tile" data-i="${i}" ${ctx.answered?'disabled':''}>${esc(ch)}</button>`).join('');
+  return `<span class="quiz-card__tag">${unitNoFor(w)} · 小老师纠正时间</span>
+    <div style="text-align:center"><span class="quiz-card__em">${w.em}</span>
+      <div class="quiz-card__prompt">${esc(w.zh)}</div>
+      <p class="quiz-card__hint">${w.en} · 帮${unitById(ctx.unitId).ponyName}把正确拼写补出来</p>
+      <button class="big-speak" data-action="say" data-text="${esc(w.en)}">🔊 听发音提示</button></div>
+    <div class="spell-slots">${slots}</div><div class="tile-grid">${tiles}</div>
+    <div class="spell-tools"><button class="btn btn--ghost btn--sm" data-action="spell-back">⌫ 退一格</button>
+      <button class="btn btn--ghost btn--sm" data-action="spell-clear">🔄 重来</button></div>
+    ${ctx.answered?feedbackHTML(w.en):''}`;
+}
+
+/* 中英连连看 · 整屏配对 */
+function matchView(u,title,guide,total){
+  const b=ctx.boards[ctx.boardIdx],pct=Math.round(ctx.idx/total*100);
+  const card=(o,side)=>{
+    const sel=ctx.matchSel&&ctx.matchSel.side===side&&ctx.matchSel.key===o.key;
+    const cls=['match-card','match-card--'+side,sel?'match-card--sel':'',b.wrong.has(o.key)?'match-card--no':'',b.cleared.has(o.key)?'match-card--gone':''].filter(Boolean).join(' ');
+    return `<button class="${cls}" data-action="match-card" data-side="${side}" data-key="${esc(o.key)}" ${b.cleared.has(o.key)||b.done?'disabled':''}>${esc(o.text)}</button>`;
+  };
+  return `<div data-scene="${u.id}">
+    <div class="play-top">
+      <button class="btn btn--ghost btn--sm" data-action="unit" data-id="${u.id}">← 退出</button>
+      <span class="play-top__label">${title} · ${u.no} · 已配 ${ctx.idx}/${total} 对</span>
+      <div class="play-top__bar"><div class="play-top__fill" style="width:${pct}%"></div></div>
+      <span class="pill pill--star">⭐ ${ctx.score}</span>
+    </div>
+    <div class="play-stage">${guide}<div class="quiz-card">
+      <span class="quiz-card__tag">第 ${ctx.boardIdx+1}/${ctx.boards.length} 组 · 拼写 ↔ 中文配对</span>
+      <p class="quiz-card__hint">先点左边的英文，再点右边对应的中文，配成一对就一起消失～</p>
+      <div class="match-board">
+        <div class="match-col match-col--en">${b.en.map(o=>card(o,'en')).join('')}</div>
+        <div class="match-col match-col--zh">${b.zh.map(o=>card(o,'zh')).join('')}</div>
+      </div>
+      ${ctx.matchMsg?`<div class="feedback ${ctx.lastOk?'':'feedback--no'}" role="status">
+        <span>${esc(ctx.matchMsg)}</span>
+        ${b.done?`<button class="btn btn--sm btn--scene" data-action="match-next">${ctx.boardIdx+1>=ctx.boards.length?'看结果 →':'下一组 →'}</button>`:''}</div>`:''}
+    </div></div>
+  </div>`;
+}
+
 /* 结算页 */
 function renderResult(){
   const total=ctx.items.length,score=ctx.score,pct=Math.round(score/total*100),u=unitById(ctx.unitId);
@@ -1039,7 +1536,7 @@ function renderResult(){
     <div class="result-card">
       <div class="result-card__stars">${perfect?'🌟🌈🌟':(pct>=60?'⭐🌟⭐':'✨⭐✨')}</div>
       <h1>${perfect?'太厉害啦，全对！':(pct>=60?'表现真棒！':'继续加油哦！')}</h1>
-      <p class="result-card__score">本轮完整走过 ${words||total} 个${ctx.mode==='sentence'?'句型':'单词'} · 答对 ${score}/${total} 题 · 收集 ${score} 颗星</p>
+      <p class="result-card__score">本轮完整走过 ${words||total} 个${ctx.mode==='sentence'?'句型':'单词'} · 答对 ${score}/${total} 题 · 累计 ${store.stars} 颗友谊之星</p>
       <p class="speech" style="display:inline-block;text-align:left;margin-bottom:var(--space-5)">
         <span class="speech__en">${perfect?'You are a super star!':"Great job! Let's try again!"}</span>
         <span class="speech__zh">${u.ponyName}说：${perfect?'你就是今天的单词小达人！':'多读几遍，下次一定更棒～'}</span></p>
@@ -1092,13 +1589,22 @@ function render(){
   else if(view==='play')app.innerHTML=renderPlay();
   else if(view==='result')app.innerHTML=renderResult();
   else if(view==='wrong')app.innerHTML=renderWrong();
+  else if(view==='coach')app.innerHTML=renderCoach();
+  if(dexWord)app.innerHTML+=dexModalHTML();
 }
 document.addEventListener('click',e=>{
+  if(e.target.classList&&e.target.classList.contains('dex-modal')){dexWord=null;render();return}
   const el=e.target.closest('[data-action]');if(!el)return;
   const a=el.dataset.action,id=el.dataset.id;
-  if(a==='home'){if(ctx.mode==='full')saveCheckpoint();go('home')}
+  if(a==='home'){if(ctx.mode==='full')saveCheckpoint();dexWord=null;go('home')}
   else if(a==='unit')go('unit',{id});
   else if(a==='wrong')go('wrong');
+  else if(a==='coach')go('coach');
+  else if(a==='dex-tab'){dexUnit=id;dexWord=null;render()}
+  else if(a==='dex-word'){dexWord=ALL_WORDS.find(w=>w.unitId===id&&w.en===el.dataset.en)||dexWord;if(dexWord)dexUnit=dexWord.unitId;render()}
+  else if(a==='dex-close'){dexWord=null;render()}
+  else if(a==='suggest-practice')suggestPractice(id);
+  else if(a==='teach')startPlay('teach',id);
   else if(a==='full')startFull();
   else if(a==='resume')resumeFull();
   else if(a==='sound'){store.sound=!store.sound;saveStore();updateStats();if(!store.sound&&'speechSynthesis' in window)speechSynthesis.cancel();toast(store.sound?'🔊 朗读已开启':'🔇 朗读已关闭')}
@@ -1114,10 +1620,53 @@ document.addEventListener('click',e=>{
     const val=el.dataset.val,ans=ctx.items[ctx.idx].answer;
     ctx.chosen=val;if(val===ans)correctAnswer();else wrongAnswer();
   }
+  else if(a==='basket'){
+    if(ctx.answered)return;
+    if(el.dataset.theme===ctx.items[ctx.idx].word.unitId)correctAnswer();else wrongAnswer();
+  }
+  else if(a==='teach-judge'){
+    if(ctx.answered)return;
+    const item=ctx.items[ctx.idx],sayOk=el.dataset.ok==='1',judgeOk=(!item.wrong)===sayOk;
+    if(judgeOk&&item.wrong){
+      ctx.teachFix=true;ctx.fixLetters=shuffle(item.word.en.split(''));ctx.spellFilled=[];ctx.answered=false;
+      render();toast('👩‍🏫 抓到小马的错误啦！把正确的补上吧～');
+    }else if(judgeOk){correctAnswer()}
+    else{wrongAnswer()}
+  }
+  else if(a==='teach-fix-choose'){
+    if(ctx.answered)return;
+    const item=ctx.items[ctx.idx],val=el.dataset.val;
+    ctx.chosen=val;if(val===item.word.zh)correctAnswer();else wrongAnswer();
+  }
+  else if(a==='match-card'){
+    const b=ctx.boards[ctx.boardIdx];if(!b||b.done)return;
+    const side=el.dataset.side,key=el.dataset.key;
+    b.wrong.clear();
+    if(!ctx.matchSel||ctx.matchSel.side===side){ctx.matchSel={side,key};render();return}
+    if(ctx.matchSel.key===key){
+      const o=b.en.find(x=>x.key===key)||b.zh.find(x=>x.key===key);
+      b.cleared.add(key);ctx.matchSel=null;ctx.idx++;ctx.score++;addStars(1);
+      markLearned(o.word.en,o.word.unitId);removeWrong(o.word.en);speak(o.word.en);confetti();
+      ctx.lastOk=true;ctx.matchMsg=`📌 ${o.word.en} ＝ ${o.word.zh}`;
+      if(b.cleared.size===b.en.length){b.done=true;ctx.matchMsg+=' · 这一组全配对啦！'}
+    }else{
+      b.wrong.add(key);b.wrong.add(ctx.matchSel.key);ctx.lastOk=false;
+      const o=b.en.find(x=>x.key===ctx.matchSel.key)||b.zh.find(x=>x.key===ctx.matchSel.key);
+      if(o){markSeen(o.word.en,o.word.unitId);addWrong(o.word);scheduleReview(o.word.en,o.word.unitId,false)}
+      ctx.matchSel=null;ctx.matchMsg='💡 这两个不是一对，再仔细看看～';
+    }
+    render();
+  }
+  else if(a==='match-next'){
+    ctx.boardIdx++;ctx.matchSel=null;ctx.matchMsg='';
+    if(ctx.boardIdx>=ctx.boards.length){ctx.finished=true;go('result',{...ctx})}
+    else{ctx.lastOk=null;render()}
+  }
   else if(a==='tile'){
     const item=ctx.items[ctx.idx],i=Number(el.dataset.i);
+    const letters=ctx.mode==='teach'?ctx.fixLetters:item.letters;
     if(ctx.answered||ctx.spellFilled.length>=item.word.en.length||ctx.spellFilled.some(f=>f.i===i))return;
-    ctx.spellFilled.push({i,ch:item.letters[i]});render();
+    ctx.spellFilled.push({i,ch:letters[i]});render();
     if(ctx.spellFilled.length===item.word.en.length){
       if(ctx.spellFilled.map(f=>f.ch).join('')===item.word.en)correctAnswer();else wrongAnswer();
     }
@@ -1133,7 +1682,10 @@ document.addEventListener('click',e=>{
   else if(a==='replay'){const m=ctx.mode,uid=ctx.unitId;startPlay(m,uid)}
 });
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&(view==='play'||view==='result'||view==='wrong'))go('home');
+  if(e.key==='Escape'){
+    if(dexWord){dexWord=null;render()}
+    else if(view==='play'||view==='result'||view==='wrong'||view==='coach')go('home');
+  }
   if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role="button"][data-action]')){e.preventDefault();e.target.click()}
 });
 render();
